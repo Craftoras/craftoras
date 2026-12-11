@@ -9,7 +9,6 @@
 [![Socket.IO](https://img.shields.io/badge/Socket.IO-Realtime-010101.svg?logo=socket.io)](https://socket.io/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.4+-38bdf8.svg?logo=tailwind-css)](https://tailwindcss.com/)
 [![Docker Ready](https://img.shields.io/badge/Docker-Compose%20Ready-2496ED.svg?logo=docker)](docker-compose.yml)
-[![DOI](https://zenodo.org/badge/1460295878.svg)](https://zenodo.org/badge/latestdoi/1460295878)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Supervised by](https://img.shields.io/badge/Supervised%20by-Dr.%20Muzafer%20Rasool-purple.svg)](https://github.com/darrehanrasool)
 [![Project Lead](https://img.shields.io/badge/Lead-Dar%20Rehan%20Rasool-0284c7.svg)](https://github.com/darrehanrasool)
@@ -411,9 +410,8 @@ If you reference the Craftoras project in your academic or technical work, pleas
   title        = {Craftoras: Multi-Vendor E-Commerce Platform for Kashmiri Artisanal Crafts},
   month        = nov,
   year         = 2026,
-  publisher    = {Zenodo},
+  publisher    = {GitHub},
   version      = {1.0.0},
-  doi          = {10.5281/zenodo.1460295878},
   url          = {https://github.com/Craftoras/craftoras}
 }
 ```
